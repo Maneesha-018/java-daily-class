@@ -10,9 +10,10 @@ public class sinput {
         // Scanner sc = new Scanner(System.in);
         // String name = sc.next();
         // System.out.println(name);
+        System.out.println("enter the value of n:");
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        System.out.println("enter the value of n:");
+      
         
         String [] arr = new String[n];
 
@@ -24,6 +25,7 @@ public class sinput {
         for(int i=0;i<n;i++){
             System.out.println(arr[i]);
         }
+        System.out.println(name.size());
 
     }
     
